@@ -1,0 +1,12 @@
+flask
+flask-cors
+tensorflow
+numpy
+Pillow
+gunicorn
+librosa
+soundfile
+scikit-learn
+PyJWT
+bcrypt
+opencv-python-headless
